@@ -112,7 +112,7 @@ strong{font-weight:650}
 .scrim.on{opacity:1;pointer-events:auto}
 
 /* ===== hero ===== */
-.hero{min-height:100vh;display:flex;align-items:center;padding:110px 0 60px;position:relative;overflow:hidden}
+.hero{min-height:calc(var(--vh,1vh)*100);display:flex;align-items:center;padding:110px 0 60px;position:relative;overflow:hidden}
 .hero .kicker{font-family:var(--sans);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--ox)}
 .hero h1{font-size:clamp(44px,7.4vw,98px);font-weight:400;margin:.2em 0 .25em;font-variation-settings:"SOFT" 50}
 .hero h1 em{color:var(--ox);font-weight:300}
@@ -145,7 +145,7 @@ h2.big{font-size:clamp(34px,4.6vw,58px);font-weight:400;margin:.25em 0 .4em}
 .legend b{font-family:var(--sans);font-size:12px;letter-spacing:.06em;text-transform:uppercase;display:block;margin-bottom:2px}
 
 /* parcial dividers */
-.parcial{min-height:92vh;display:flex;align-items:center;color:#fff;position:relative;overflow:hidden}
+.parcial{min-height:calc(var(--vh,1vh)*92);display:flex;align-items:center;color:#fff;position:relative;overflow:hidden}
 .parcial.one{background:var(--p1)}
 .parcial.two{background:var(--p2)}
 :root[data-theme="dark"] .parcial, :root:not([data-theme="light"]) .parcial{color:#fff}
@@ -223,26 +223,26 @@ details.preg .ans{border-top:1px solid var(--line);margin-top:12px;padding-top:1
 .scrolly.flip{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
 .scrolly.flip .fig{order:-1}
 .steps{position:relative;z-index:2}
-.step{min-height:78vh;display:flex;align-items:center;padding:6vh 0}
-.step:first-child{min-height:62vh}
-.step:last-child{min-height:84vh}
+.step{min-height:calc(var(--vh,1vh)*78);display:flex;align-items:center;padding:calc(var(--vh,1vh)*6) 0}
+.step:first-child{min-height:calc(var(--vh,1vh)*62)}
+.step:last-child{min-height:calc(var(--vh,1vh)*84)}
 .step .sc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 24px;box-shadow:var(--shadow);opacity:.35;transition:opacity .45s,transform .45s;transform:translateY(8px);width:100%}
 .step.active .sc{opacity:1;transform:none;border-color:color-mix(in srgb,var(--ox) 35%,var(--line))}
 .step .sc h5{font-family:var(--sans);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ox);margin:0 0 6px;font-weight:600}
 .step .sc p{margin:.4em 0}
-.fig{position:sticky;top:84px;height:calc(100vh - 110px);display:flex;flex-direction:column;justify-content:center;z-index:1}
+.fig{position:sticky;top:84px;height:calc(var(--vh,1vh)*100 - 110px);display:flex;flex-direction:column;justify-content:center;z-index:1}
 .fig .frame{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:var(--shadow);width:100%}
 .fig .cap{font-family:var(--sans);font-size:12px;color:var(--ink2);margin:10px 4px 0;line-height:1.4}
-.fig svg{width:100%;height:auto;display:block;max-height:calc(100vh - 190px)}
+.fig svg{width:100%;height:auto;display:block;max-height:calc(var(--vh,1vh)*100 - 190px)}
 @media (max-width:900px){
   .scrolly,.scrolly.flip{grid-template-columns:1fr;gap:0}
   .scrolly .fig,.scrolly.flip .fig{order:-1}
-  .fig{top:64px;height:auto;max-height:50vh;padding:6px 0;background:var(--paper);z-index:3}
+  .fig{top:64px;height:auto;max-height:calc(var(--vh,1vh)*50);padding:6px 0;background:var(--paper);z-index:3}
   .fig .frame{padding:8px;border-radius:12px}
-  .fig svg{max-height:40vh}
+  .fig svg{max-height:calc(var(--vh,1vh)*40)}
   .fig .cap{display:none}
-  .step{min-height:62vh;align-items:flex-end;padding:0 0 6vh}
-  .step:first-child{min-height:40vh}
+  .step{min-height:calc(var(--vh,1vh)*62);align-items:flex-end;padding:0 0 calc(var(--vh,1vh)*6)}
+  .step:first-child{min-height:calc(var(--vh,1vh)*40)}
   .step .sc{background:color-mix(in srgb,var(--card) 94%,transparent)}
 }
 
@@ -389,7 +389,7 @@ p.po-obj{font-size:15.5px;color:var(--ink2);margin:4px 0 10px}
 .cmap-list li::before{content:none}
 @media (max-width:900px){.cmap-info,.cmap-tip{display:none}}
 </style>
-<script>document.documentElement.classList.add('js')</script>
+<script>document.documentElement.classList.add('js');(function(){/* --vh congela la altura de pantalla; sólo cambia si cambia el ancho (rotación). Ver doc/README.md. */var d=document.documentElement,w=innerWidth;function v(){d.style.setProperty('--vh',innerHeight/100+'px')}v();addEventListener('resize',function(){if(innerWidth!==w){w=innerWidth;v()}})})()</script>
 </head>
 <body>
 <!-- global SVG markers -->
