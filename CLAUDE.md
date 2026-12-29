@@ -10,6 +10,10 @@ Freud read in the order of the Clínica I syllabus (Facultad de Psicología, Ude
 
 Terminology follows Amorrortu/Etcheverry (pulsión, investidura, sepultamiento…).
 
+## Index
+
+This site is indexed by the repo `guias-psicologia` (https://github.com/Pasquinell/guias-psicologia), published at https://pasquinell.github.io/guias-psicologia/. Its card is under "4.º semestre". If this site changes its name, URL or scope, or is removed, update the index too: the steps are in that repo's `CLAUDE.md`.
+
 ## Commands (run from the repo root)
 
 ```bash

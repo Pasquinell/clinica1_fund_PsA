@@ -13,3 +13,7 @@ Recorrido por la bibliografía básica del curso (Freud, *Obras completas*, Amor
 - `.nojekyll`: hace que GitHub Pages sirva los archivos tal cual.
 
 Las citas marcadas ≈ son fieles al sentido; verificá la literalidad en tu edición antes de citarlas entre comillas.
+
+## Índice general
+
+Esta guía forma parte de [Guías de Psicología Udelar](https://pasquinell.github.io/guias-psicologia/). El repo que indexa todas las guías es [`guias-psicologia`](https://github.com/Pasquinell/guias-psicologia).
